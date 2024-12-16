@@ -98,20 +98,6 @@ const Card = () => {
 
   return (
     <>
-      <animated.div
-        style={{
-          opacity: test,
-          width: 100,
-          height: 100,
-          backgroundColor: "red",
-          position: "fixed",
-          top: "0",
-          left: "0",
-        }}
-      >
-        ABC
-      </animated.div>
-
       <div className="card-container bg-[violet]">
         <motion.div
           className="card-rotator"
