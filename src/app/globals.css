@@ -18,5 +18,10 @@ body {
 }
 
 .holocard {
-  background-image: url("/foil-test.jpg");
+  background-image: url("/test-front.png");
+  /* background-blend-mode: color-dodge; */
+}
+
+.holocard.reverse {
+  background-image: url("/test-back.png");
 }

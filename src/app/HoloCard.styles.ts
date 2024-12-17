@@ -58,6 +58,7 @@ export const StyledHoloCard = styled.div(
     height,
     width,
     showSparkles,
+    reverse = false,
   }: {
     active: boolean;
     activeBackgroundPosition: {
@@ -73,6 +74,7 @@ export const StyledHoloCard = styled.div(
     height: number;
     width: number;
     showSparkles: boolean;
+    reverse: boolean;
   }) => [
     css`
       width: ${width}px;
